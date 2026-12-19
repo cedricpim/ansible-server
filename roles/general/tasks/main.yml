@@ -60,7 +60,6 @@
     name: "monit"
     tasks_from: "configure"
   with_items:
-    - "acpid"
     - "at"
     - "cron"
     - "openssh-server"
